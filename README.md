@@ -17,5 +17,8 @@ GitHub Pages (kostenlos). Noch offen: Repo anlegen + Push.
 
 ## Nächste Schritte
 1. Content MLL V10 (Screenshots, Völker-Texte)
-2. Farbschema/Look final (Claude Design)
-3. Git-Repo + GitHub Pages Deploy
+2. Farbschema/Look final (Claude Design) — Prompt: `design-prompts/01_hub_prompt.md`
+3. ~~Git-Repo + Hosting~~ ✅ erledigt (`herrmkay-dev/website` → Netlify `aliquis.netlify.app`)
+4. Phase 2: "Frag mich"-Bubble mit echter Funktion — Gemini-API via Netlify
+   Function (Key kommt vom User, wird als Env-Var in Netlify hinterlegt, NIE
+   im Code). Aktuell nur Platzhalter-UI im Design vorgesehen.
